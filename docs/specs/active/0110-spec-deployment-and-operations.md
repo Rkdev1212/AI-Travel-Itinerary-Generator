@@ -1,0 +1,69 @@
+# SPEC-0110: Deployment on Vercel (Supabase + Upstash)
+
+**Version**: 1.1.0
+**Status**: Final
+**Date**: 2026-05-11
+
+## Goals
+
+- Deterministic Vercel CLI deploys using prebuilt artifacts and explicit promotion.
+- Safe secret handling.
+- Repeatable feature-aware environment validation.
+
+For operational runbooks (monitoring, alerting, incident response, secret rotation), see [Deployment Runbook](../../runbooks/deployment-vercel.md).
+
+## Non-goals
+
+- Self-hosted infrastructure (Vercel is the canonical platform).
+- Providing production runbooks for incident response or scaling (see [Deployment Runbook](../../runbooks/deployment-vercel.md)).
+- Supporting multiple deployment platforms (Vercel is the standardized target).
+
+## Requirements
+
+- Vercel Project configured with:
+  - Git deployments disabled; `.github/workflows/deploy.yml` owns build, smoke,
+    and promotion.
+  - Supabase integration (env vars)
+  - Upstash integration (env vars)
+  - BotID (Vercel's bot detection) enabled for configured routes (see [ADR-0059](../../architecture/decisions/adr-0059-botid-chat-and-agents.md))
+  - Proxy enabled via `src/proxy.ts` (CSP nonce + baseline security headers + Supabase SSR cookie refresh)
+
+- Environment validation:
+  - Runtime schema: `src/domain/schemas/env.ts`
+  - Deploy gate: `scripts/verify-production-env.mjs`
+  - Fails fast on missing/invalid production secrets before build/deploy.
+
+- Required environment groups:
+  - Core origins: `APP_BASE_URL`, public app/API/site URLs, and CSP report origin.
+  - Supabase: project URL, publishable key, service role key, JWT secret, and Vault RPC support.
+  - Security: `HMAC_SECRET`, `TELEMETRY_HASH_SECRET`, and `BYOK_HEALTHCHECK_KEY`.
+  - Upstash: Redis REST credentials, QStash token, and QStash signing keys.
+  - Feature-aware providers: Stripe, Resend, Amadeus, Duffel, Expedia, analytics,
+    and AI provider keys are required only when the corresponding feature is enabled.
+
+## Environment setup
+
+1) Link the repository to a Vercel project, but keep Vercel Git deployments disabled.
+2) Configure Supabase and Upstash integrations or set equivalent env vars manually.
+3) Enable BotID for the routes described in ADR-0059.
+4) Run `pnpm deploy:check-env`.
+5) Build with `vercel build --prod`.
+6) Deploy the prebuilt artifact with `vercel deploy --prebuilt --prod --skip-domain`.
+7) Run `pnpm deploy:smoke -- --url "$DEPLOYMENT_URL"`.
+8) Promote with `vercel promote "$DEPLOYMENT_URL" --yes --timeout=5m`.
+
+Notes:
+
+- Nonce-based CSP (via Proxy) requires request-time values for inline scripts/styles. With Cache Components enabled, keep Dynamic API access (e.g. `headers()`) inside `<Suspense>` boundaries so PPR can stream dynamic content without blocking the build.
+- Many sensitive routes fail-closed when Upstash is unavailable; ensure Upstash env vars are configured for preview + production.
+
+## References
+
+```text
+Next.js on Vercel: https://vercel.com/docs/frameworks/full-stack/nextjs
+Vercel docs: https://vercel.com/docs
+Supabase Next.js quickstart: https://supabase.com/docs/guides/getting-started/quickstarts/nextjs
+Upstash: https://upstash.com/docs
+Deployment Runbook: ../../runbooks/deployment-vercel.md
+Environment Validation Schema: ../../../src/domain/schemas/env.ts
+```
