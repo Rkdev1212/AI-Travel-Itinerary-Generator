@@ -8,7 +8,7 @@ import { MAIN_CONTENT_ID } from "@/lib/a11y/landmarks";
 export default function Loading() {
   return (
     <main id={MAIN_CONTENT_ID} className="flex-1" tabIndex={-1}>
-      <PageLoading message="Loading TripSage…" />
+      <PageLoading message="Loading VoyagePilot…" />
     </main>
   );
 }

@@ -1,5 +1,5 @@
 /**
- * @fileoverview Marketing homepage composition for TripSage AI.
+ * @fileoverview Marketing homepage composition for VoyagePilot AI.
  */
 
 import {
@@ -44,7 +44,7 @@ type FeatureCard = {
 const FEATURE_CARDS = [
   {
     description:
-      "Describe the vibe, constraints, and must‑dos. TripSage turns it into an itinerary you can refine.",
+      "Describe the vibe, constraints, and must‑dos. VoyagePilot turns it into an itinerary you can refine.",
     highlights: ["Day-by-day structure", "Editable options", "Shareable output"],
     href: ROUTES.aiDemo,
     icon: SparklesIcon,
@@ -97,7 +97,7 @@ const FEATURE_CARDS = [
 const STEPS = [
   {
     description:
-      "Tell TripSage where you’re going, when, and what you care about, pace, food, budget, and priorities.",
+      "Tell VoyagePilot where you’re going, when, and what you care about, pace, food, budget, and priorities.",
     icon: MapPinIcon,
     title: "Set your constraints",
   },
@@ -204,7 +204,7 @@ export function MarketingHome() {
                   </h1>
 
                   <p className="max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-                    TripSage AI turns your preferences and constraints into a day-by-day
+                    VoyagePilot AI turns your preferences and constraints into a day-by-day
                     itinerary you can refine. Add guardrails, swap options, and keep
                     your trip organized from idea to departure.
                   </p>
@@ -367,7 +367,7 @@ export function MarketingHome() {
                   Everything you need to plan faster
                 </h2>
                 <p className="max-w-2xl text-muted-foreground">
-                  TripSage is opinionated about structure, not about your travel style.
+                  VoyagePilot is opinionated about structure, not about your travel style.
                   Keep the plan clean, editable, and easy to share.
                 </p>
               </div>
@@ -496,7 +496,7 @@ export function MarketingHome() {
                   Designed for real travel days
                 </h2>
                 <p className="text-muted-foreground">
-                  TripSage focuses on the annoying details, timing, pacing, and
+                  VoyagePilot focuses on the annoying details, timing, pacing, and
                   tradeoffs, so the plan holds up when you’re actually on the move.
                 </p>
                 <Button asChild variant="link" className="px-0">
@@ -575,7 +575,7 @@ export function MarketingHome() {
       <footer className="border-t">
         <MarketingContainer className="flex flex-col items-center justify-between gap-4 py-8 md:h-24 md:flex-row md:py-0">
           <p className="text-center text-sm leading-loose text-muted-foreground md:text-left">
-            © <CurrentYear /> TripSage AI. All rights reserved.
+            © <CurrentYear /> VoyagePilot AI. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <Link

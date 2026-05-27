@@ -420,7 +420,7 @@ export function ChatClient(): ReactElement {
           <PromptInputHeader />
           <PromptInputBody>
             <PromptInputTextarea
-              placeholder="Ask TripSage AI anything about travel planning…"
+              placeholder="Ask VoyagePilot AI anything about travel planning…"
               aria-label="Chat prompt"
               value={input}
               onChange={(e) => setInput(e.target.value)}

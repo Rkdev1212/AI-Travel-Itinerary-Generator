@@ -36,7 +36,7 @@ export function Navbar() {
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-8">
           <Link href="/" className="font-bold text-xl flex items-center">
-            TripSage<span className="text-highlight ml-1">AI</span>
+            VoyagePilot<span className="text-highlight ml-1">AI</span>
           </Link>
 
           <nav

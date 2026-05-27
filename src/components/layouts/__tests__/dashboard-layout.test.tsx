@@ -91,6 +91,6 @@ describe("DashboardLayoutView", () => {
     expect(screen.getByTestId("user-nav")).toHaveTextContent("Test User");
     expect(screen.getByTestId("theme-toggle")).toBeInTheDocument();
     expect(screen.getByTestId("child")).toBeInTheDocument();
-    expect(screen.getByText("TripSage AI")).toBeInTheDocument();
+    expect(screen.getByText("VoyagePilot AI")).toBeInTheDocument();
   });
 });

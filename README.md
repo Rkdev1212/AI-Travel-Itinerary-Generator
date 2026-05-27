@@ -1,4 +1,4 @@
-# 🌟 TripSage AI
+# 🌟 VoyagePilot AI
 
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black.svg)](https://nextjs.org)
 [![AI SDK v6](https://img.shields.io/badge/Vercel%20AI%20SDK-v6-blue.svg)](https://ai-sdk.dev)
@@ -20,7 +20,7 @@
 
 ---
 
-TripSage AI is a travel planning platform that combines the power of modern
+VoyagePilot AI is a travel planning platform that combines the power of modern
 AI agents with rich AI SDK v6 tools and all-in-one travel services.
 
 ## ✨ Key Features
@@ -246,7 +246,7 @@ We welcome contributions! See the [Development Guide](docs/development/core/deve
 
 ## Performance
 
-TripSage AI is optimized for high performance and global scalability:
+VoyagePilot AI is optimized for high performance and global scalability:
 
 - **Response Times**: Sub-200ms for cached requests via Upstash Redis HTTP API
 - **Edge Performance**: Sub-10ms global latency with Vercel Edge runtime and Upstash Redis distributed caching

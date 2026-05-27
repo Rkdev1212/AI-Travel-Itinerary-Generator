@@ -21,7 +21,7 @@ import { cn } from "@/lib/utils";
 /** Metadata for the marketing FAQ page. */
 export const metadata: Metadata = {
   description:
-    "Answers to common questions about TripSage AI: how planning works, budgets, editing, sharing, and more.",
+    "Answers to common questions about VoyagePilot AI: how planning works, budgets, editing, sharing, and more.",
   title: "FAQs",
 };
 
@@ -34,7 +34,7 @@ const FAQS = [
   },
   {
     answer:
-      "TripSage helps you set a budget range and see tradeoffs as you adjust pace, lodging, and activities. You can keep multiple options without losing structure.",
+      "VoyagePilot helps you set a budget range and see tradeoffs as you adjust pace, lodging, and activities. You can keep multiple options without losing structure.",
     question: "How do budgets work?",
     value: "budget",
   },
@@ -58,7 +58,7 @@ const FAQS = [
   },
   {
     answer:
-      "TripSage is built to be transparent: clear assumptions, editable output, and tradeoffs you can understand. When something is uncertain, the UI should make that visible.",
+      "VoyagePilot is built to be transparent: clear assumptions, editable output, and tradeoffs you can understand. When something is uncertain, the UI should make that visible.",
     question: "How do you keep recommendations trustworthy?",
     value: "trust",
   },

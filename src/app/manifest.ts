@@ -9,7 +9,7 @@ import type { MetadataRoute } from "next";
  * @returns The web app manifest metadata.
  */
 export default function manifest(): MetadataRoute.Manifest {
-  const name = process.env.NEXT_PUBLIC_APP_NAME?.trim() || "TripSage AI";
+  const name = process.env.NEXT_PUBLIC_APP_NAME?.trim() || "VoyagePilot AI";
 
   return {
     background_color: "#0b0b0f",

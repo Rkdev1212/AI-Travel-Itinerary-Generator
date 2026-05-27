@@ -43,9 +43,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  applicationName: "TripSage AI",
-  authors: [{ name: "TripSage Team" }],
-  creator: "TripSage Team",
+  applicationName: "VoyagePilot AI",
+  authors: [{ name: "VoyagePilot Team" }],
+  creator: "VoyagePilot Team",
   description: "Plan your perfect trip with AI-powered recommendations and insights",
   formatDetection: {
     address: false,
@@ -62,28 +62,28 @@ export const metadata: Metadata = {
     description: "Plan smarter trips with AI-powered recommendations and itineraries.",
     images: [
       {
-        alt: "TripSage AI",
+        alt: "VoyagePilot AI",
         height: 630,
         url: "/opengraph-image",
         width: 1200,
       },
     ],
     locale: "en_US",
-    siteName: "TripSage AI",
-    title: "TripSage AI",
+    siteName: "VoyagePilot AI",
+    title: "VoyagePilot AI",
     type: "website",
     url: "/",
   },
-  publisher: "TripSage Team",
+  publisher: "VoyagePilot Team",
   title: {
-    default: "TripSage AI",
-    template: "%s | TripSage AI",
+    default: "VoyagePilot AI",
+    template: "%s | VoyagePilot AI",
   },
   twitter: {
     card: "summary_large_image",
     description: "Plan smarter trips with AI-powered recommendations and itineraries.",
     images: ["/opengraph-image"],
-    title: "TripSage AI",
+    title: "VoyagePilot AI",
   },
 };
 

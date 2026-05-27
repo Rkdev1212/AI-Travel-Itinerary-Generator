@@ -12,8 +12,8 @@ import { MAIN_CONTENT_ID } from "@/lib/a11y/landmarks";
 import { ROUTES } from "@/lib/routes";
 
 export const metadata: Metadata = {
-  description: "The terms that govern use of TripSage AI.",
-  title: "Terms of Service - TripSage AI",
+  description: "The terms that govern use of VoyagePilot AI.",
+  title: "Terms of Service - VoyagePilot AI",
 };
 
 // biome-ignore lint/suspicious/useAwait: Next.js `"use cache"` requires an async function export.

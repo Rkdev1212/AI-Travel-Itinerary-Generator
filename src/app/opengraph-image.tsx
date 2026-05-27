@@ -5,7 +5,7 @@
 import { ImageResponse } from "next/og";
 
 /** Alt text for the Open Graph image. */
-export const alt = "TripSage AI";
+export const alt = "VoyagePilot AI";
 
 /** Dimensions for the Open Graph image (1200×630 standard). */
 export const size = { height: 630, width: 1200 };
@@ -42,7 +42,7 @@ export default function OpenGraphImage() {
         }}
       >
         <div style={{ fontSize: 72, fontWeight: 800, letterSpacing: -2 }}>
-          TripSage AI
+          VoyagePilot AI
         </div>
         <div style={{ fontSize: 34, opacity: 0.92 }}>
           Intelligent travel planning with personalized recommendations, budgets, and

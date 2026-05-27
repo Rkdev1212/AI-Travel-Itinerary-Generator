@@ -13,6 +13,6 @@ describe("Root Loading (loading.tsx)", () => {
     const main = screen.getByRole("main");
     expect(main).toHaveAttribute("id", MAIN_CONTENT_ID);
     expect(main).toHaveAttribute("tabindex", "-1");
-    expect(screen.getByText("Loading TripSage…")).toBeInTheDocument();
+    expect(screen.getByText("Loading VoyagePilot…")).toBeInTheDocument();
   });
 });
